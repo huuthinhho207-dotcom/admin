@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Bài viết - Pao Gaming News</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Thêm một chút CSS cho thanh công cụ bộ lọc */
+        .filter-bar {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .filter-bar input, .filter-bar select {
+            padding: 8px 15px;
+            border-radius: 4px;
+            border: 1px solid #333;
+            background-color: #2a2a35;
+            color: white;
+        }
+        .filter-bar input { flex-grow: 1; }
+    </style>
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2>PAO <span>ADMIN</span></h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="../index.html">📊 Tổng quan</a></li>
+                <li class="active"><a href="./posts.html">📝 Quản lý bài viết</a></li>
+                <li><a href="./categories.html">📁 Quản lý danh mục</a></li>
+                <li><a href="./members.html">👥 Thành viên</a></li>
+                <li><a href="./settings.html">⚙️ Cài đặt Web</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn">Đăng xuất</button>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <header class="topbar">
+                <h2>Quản lý Bài viết</h2>
+                <div class="admin-profile">
+                    <span>Xin chào, <strong>Quản trị viên</strong></span>
+                    <div class="avatar">
+                        <p>HHT</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="recent-posts">
+                <div class="section-header">
+                    <h3>Tất cả bài viết</h3>
+                    <button class="btn-primary" id="add-post-btn">+ Viết bài mới</button>
+                </div>
+
+                <div class="filter-bar">
+                    <input type="text" placeholder="🔍 Tìm kiếm tiêu đề bài viết...">
+                    <select>
+                        <option value="">Tất cả chuyên mục</option>
+                        <option value="modding">Modding / Tutorial</option>
+                        <option value="gacha">Gacha / RPG</option>
+                        <option value="esports">Esports / Fighting</option>
+                    </select>
+                    <select>
+                        <option value="">Tất cả trạng thái</option>
+                        <option value="published">Đã đăng</option>
+                        <option value="draft">Bản nháp</option>
+                    </select>
+                </div>
+                
+                <div class="table-container">
+                    <table id="posts-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tiêu đề bài viết</th>
+                                <th>Chuyên mục</th>
+                                <th>Lượt xem</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#105</td>
+                                <td>Hướng dẫn code mod Bulbin cho Don't Starve Together</td>
+                                <td>Modding / Tutorial</td>
+                                <td>1,240</td>
+                                <td><span class="status published">Đã đăng</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#104</td>
+                                <td>Arknights: Endfield - Phân tích cơ chế xây dựng</td>
+                                <td>Gacha / RPG</td>
+                                <td>--</td>
+                                <td><span class="status draft">Bản nháp</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                    <button class="btn-upload">Đăng</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#103</td>
+                                <td>Top 5 cấu hình laptop tối ưu để leo rank Street Fighter 6</td>
+                                <td>Phần cứng</td>
+                                <td>3,105</td>
+                                <td><span class="status published">Đã đăng</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#102</td>
+                                <td>Naraka: Bladepoint công bố vũ khí cận chiến mới</td>
+                                <td>Battle Royale</td>
+                                <td>4,500</td>
+                                <td><span class="status published">Đã đăng</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

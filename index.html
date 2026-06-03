@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản trị - Pao Gaming News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2>PAO <span>ADMIN</span></h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active"><a href="./index.html">📊 Tổng quan</a></li>
+                <li><a href="./pages/posts.html">📝 Quản lý bài viết</a></li>
+                <li><a href="./pages/categories.html">📁 Quản lý danh mục</a></li>
+                <li><a href="./pages/members.html">👥 Thành viên</a></li>
+                <li><a href="#">⚙️ Cài đặt</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn">Đăng xuất</button>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <header class="topbar">
+                <h2>Bảng điều khiển (Dashboard)</h2>
+                <div class="admin-profile">
+                    <span>Xin chào, <strong>Quản trị viên</strong></span>
+                    <div class="avatar">
+                        <p>HHT</p>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>Tổng bài viết</h3>
+                    <p class="number">3</p>
+                </div>
+                <div class="card">
+                    <h3>Lượt truy cập (Tháng)</h3>
+                    <p class="number">6</p>
+                </div>
+                <div class="card">
+                    <h3>Bình luận mới</h3>
+                    <p class="number">0</p>
+                </div>
+            </div>
+
+            <section class="recent-posts">
+                <div class="section-header">
+                    <h3>Bài viết gần đây</h3>
+                    <button class="btn-primary" id="add-post-btn">+ Thêm bài viết mới</button>
+                </div>
+                
+                <div class="table-container">
+                    <table id="posts-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tiêu đề bài viết</th>
+                                <th>Chuyên mục</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#105</td>
+                                <td>Hướng dẫn code mod Bulbin cho Don't Starve Together</td>
+                                <td>Modding / Tutorial</td>
+                                <td><span class="status published">Đã đăng</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                    <button class="btn-upload">Đăng</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#104</td>
+                                <td>Arknights: Endfield - Phân tích cơ chế xây dựng</td>
+                                <td>Gacha / RPG</td>
+                                <td><span class="status draft">Bản nháp</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                    <button class="btn-upload">Đăng</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#103</td>
+                                <td>Top 5 cấu hình laptop tối ưu để leo rank Street Fighter 6</td>
+                                <td>Phần cứng</td>
+                                <td><span class="status published">Đã đăng</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                    <button class="btn-upload">Đăng</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

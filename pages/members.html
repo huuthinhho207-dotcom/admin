@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Thành viên - Pao Gaming News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2>PAO <span>ADMIN</span></h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="../index.html">📊 Tổng quan</a></li>
+                <li><a href="./user for admin/index.html">📝 Quản lý bài viết</a></li>
+                <li><a href="./categories.html">📁 Quản lý danh mục</a></li>
+                <li class="active"><a href="./members.html">👥 Thành viên</a></li>
+                <li><a href="#">⚙️ Cài đặt</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn">Đăng xuất</button>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <header class="topbar">
+                <h2>Quản lý Thành viên</h2>
+                <div class="admin-profile">
+                    <span>Xin chào, <strong>Quản trị viên</strong></span>
+                    <div class="avatar">
+                        <p>HHT</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="recent-posts">
+                <div class="section-header">
+                    <h3>Danh sách tài khoản</h3>
+                    <button class="btn-primary" id="add-member-btn">+ Thêm thành viên</button>
+                </div>
+                
+                <div class="table-container">
+                    <table id="members-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tên hiển thị</th>
+                                <th>Email</th>
+                                <th>Vai trò</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#U001</td>
+                                <td>Hồ Hữu Thịnh</td>
+                                <td>0306251451@caothang.edu.vn</td>
+                                <td><strong>Admin</strong></td>
+                                <td><span class="status published">Hoạt động</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#U002</td>
+                                <td>Ngọc nguyên</td>
+                                <td>mylove@gmail.com</td>
+                                <td>Biên tập viên</td>
+                                <td><span class="status published">Hoạt động</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Khóa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#U003</td>
+                                <td>Gamer_X</td>
+                                <td>gamerx123@gmail.com</td>
+                                <td>Người dùng</td>
+                                <td><span class="status draft">Đã khóa</span></td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-upload">Mở khóa</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

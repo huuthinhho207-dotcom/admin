@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Danh mục - Pao Gaming News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2>PAO <span>ADMIN</span></h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="../index.html">📊 Tổng quan</a></li>
+                <li><a href="./user for admin/index.html">📝 Quản lý bài viết</a></li>
+                <li class="active"><a href="./categories.html">📁 Quản lý danh mục</a></li>
+                <li><a href="./members.html">👥 Thành viên</a></li>
+                <li><a href="#">⚙️ Cài đặt</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn">Đăng xuất</button>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <header class="topbar">
+                <h2>Quản lý Danh mục</h2>
+                <div class="admin-profile">
+                    <span>Xin chào, <strong>Quản trị viên</strong></span>
+                    <div class="avatar">
+                        <p>HHT</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="recent-posts">
+                <div class="section-header">
+                    <h3>Danh sách chuyên mục</h3>
+                    <button class="btn-primary" id="add-category-btn">+ Thêm danh mục mới</button>
+                </div>
+                
+                <div class="table-container">
+                    <table id="categories-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tên danh mục</th>
+                                <th>Đường dẫn (Slug)</th>
+                                <th>Số bài viết</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#C01</td>
+                                <td>Modding / Tutorial</td>
+                                <td>/modding-tutorial</td>
+                                <td>12</td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#C02</td>
+                                <td>Gacha / RPG</td>
+                                <td>/gacha-rpg</td>
+                                <td>8</td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#C03</td>
+                                <td>Phần cứng</td>
+                                <td>/phan-cung</td>
+                                <td>5</td>
+                                <td>
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
